@@ -1,17 +1,21 @@
 # ZIPPTO NIGHT OWL 🌙
+
 ### Night-Time Delivery Profitability & Customer Behaviour Analysis
 
 ## Project Overview
+
 Zippto Night Owl is a data analytics project developed for **India AI Open – Round 2 (Data Analyst Build)**.
 
 The project evaluates the business performance of night-time food delivery operations, focusing on profitability, customer behaviour, delivery performance, refunds, and the impact of a free-delivery experiment.
 
 ## Business Problem
+
 Night-time delivery operations may increase customer convenience and order volumes, but they also introduce additional operational costs.
 
 The objective is to determine whether night-time delivery is financially sustainable and identify opportunities to improve profitability.
 
 ## Project Objectives
+
 - Analyse delivered orders and net GMV.
 - Compare night-time and daytime order performance.
 - Calculate contribution margin per order.
@@ -22,6 +26,7 @@ The objective is to determine whether night-time delivery is financially sustain
 - Provide actionable business recommendations.
 
 ## Dataset
+
 The project uses the Zippto Night Owl v1.1 dataset, containing:
 
 - Orders data
@@ -33,6 +38,7 @@ The project uses the Zippto Night Owl v1.1 dataset, containing:
 - Business cost configuration
 
 ## Methodology
+
 1. Data cleaning and preprocessing
 2. Duplicate and test-order handling
 3. City name standardisation
@@ -48,6 +54,7 @@ The project uses the Zippto Night Owl v1.1 dataset, containing:
 **Launch Date:** 28 September 2026.
 
 ## Business Questions
+
 The analysis addresses 12 business questions covering:
 
 1. Delivered orders after cleaning
@@ -64,6 +71,7 @@ The analysis addresses 12 business questions covering:
 12. Free-delivery experiment performance
 
 ## Tools & Technologies
+
 - Python
 - Jupyter Notebook
 - Pandas
@@ -73,6 +81,7 @@ The analysis addresses 12 business questions covering:
 - Data Analysis and Visualisation
 
 ## Project Deliverables
+
 - Exploratory data analysis
 - Data cleaning and preprocessing
 - Business metric calculations
@@ -80,41 +89,46 @@ The analysis addresses 12 business questions covering:
 - City-wise profitability insights
 - Experiment analysis
 - Business recommendations
-- CFO-focused business report
 
 ## Repository Structure
+
 ```text
 zippto-night-owl/
 │
 ├── README.md
 ├── Zippto_Night_Owl_Analysis.ipynb
-├── data/
-│   ├── orders.csv
-│   ├── customers.csv
-│   ├── stores.csv
-│   ├── riders.csv
-│   ├── experiment_assignment.csv
-│   ├── cost_rider_by_hour.csv
-│   ├── cost_sheet.json
-│   ├── questions.md
-│   └── README.md
 │
-└── reports/
-    └── Zippto_Night_Owl_CFO_Report.pdf
+└── data/
+    ├── orders.csv
+    ├── customers.csv
+    ├── stores.csv
+    ├── riders.csv
+    ├── experiment_assignment.csv
+    ├── cost_rider_by_hour.csv
+    ├── cost_sheet.json
+    ├── questions.md
+    └── README.md
 ```
 
 ## How to Run
+
 1. Clone or download this repository.
 2. Ensure Python and Jupyter Notebook are installed.
 3. Install the required libraries:
-   `pip install pandas numpy matplotlib seaborn`
+
+```bash
+pip install pandas numpy matplotlib seaborn
+```
+
 4. Open `Zippto_Night_Owl_Analysis.ipynb`.
 5. Run all notebook cells.
 
 ## Conclusion
+
 This project provides a data-driven evaluation of night-time delivery operations and helps identify profitability challenges, customer behaviour patterns, and opportunities for operational improvement.
 
 ---
+
 **Project:** Zippto Night Owl  
 **Competition:** India AI Open – Round 2  
 **Track:** Data Analyst (Build)
