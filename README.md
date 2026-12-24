@@ -8,6 +8,14 @@ Zippto Night Owl is a data analytics project developed for **India AI Open – R
 
 The project evaluates the business performance of night-time food delivery operations, focusing on profitability, customer behaviour, delivery performance, refunds, and the impact of a free-delivery experiment.
 
+## Live Demo
+
+**Interactive Streamlit Dashboard:**
+
+[https://zippto-night-owl-nandini-2026.streamlit.app/](https://zippto-night-owl-nandini-2026.streamlit.app/)
+
+Explore the dashboard to understand night-time delivery performance through interactive visualisations and filters. It presents key business metrics, order trends, city-level comparisons, delivery performance, and profitability insights.
+
 ## Business Problem
 
 Night-time delivery operations may increase customer convenience and order volumes, but they also introduce additional operational costs.
@@ -78,6 +86,7 @@ The analysis addresses 12 business questions covering:
 - NumPy
 - Matplotlib
 - Seaborn
+- Streamlit
 - Data Analysis and Visualisation
 
 ## Project Deliverables
@@ -89,6 +98,7 @@ The analysis addresses 12 business questions covering:
 - City-wise profitability insights
 - Experiment analysis
 - Business recommendations
+- Interactive Streamlit dashboard
 
 ## Repository Structure
 
